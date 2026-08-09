@@ -1,0 +1,160 @@
+{
+  "buildings": [
+    {
+      "id": "b1",
+      "name": "Building A (CSE & Academic Block)",
+      "description": "Main academic building housing Computer Science department, HOD offices, and primary lecture halls."
+    },
+    {
+      "id": "b2",
+      "name": "Building B (ECE & Library Block)",
+      "description": "Secondary block containing Electronics department, Central Library, and University Auditorium."
+    },
+    {
+      "id": "out",
+      "name": "Campus Grounds & Connectors",
+      "description": "Outdoor walkways connecting major campus buildings, Canteen, and Main Entrance."
+    }
+  ],
+  "floors": [
+    {
+      "id": "b1-f0",
+      "buildingId": "b1",
+      "level": 0,
+      "name": "Ground Floor",
+      "svgMapUrl": "/maps/b1-f0.svg"
+    },
+    {
+      "id": "b1-f1",
+      "buildingId": "b1",
+      "level": 1,
+      "name": "1st Floor",
+      "svgMapUrl": "/maps/b1-f1.svg"
+    },
+    {
+      "id": "b1-f2",
+      "buildingId": "b1",
+      "level": 2,
+      "name": "2nd Floor",
+      "svgMapUrl": "/maps/b1-f2.svg"
+    },
+    {
+      "id": "b2-f0",
+      "buildingId": "b2",
+      "level": 0,
+      "name": "Ground Floor",
+      "svgMapUrl": "/maps/b2-f0.svg"
+    },
+    {
+      "id": "b2-f1",
+      "buildingId": "b2",
+      "level": 1,
+      "name": "1st Floor",
+      "svgMapUrl": "/maps/b2-f1.svg"
+    },
+    {
+      "id": "out-f0",
+      "buildingId": "out",
+      "level": 0,
+      "name": "Campus Walkways",
+      "svgMapUrl": "/maps/out-f0.svg"
+    }
+  ],
+  "nodes": [
+    { "id": "b1-f0-n1", "floorId": "b1-f0", "name": "Main Entrance A", "type": "entrance", "x": 100, "y": 350, "isAccessible": true, "category": "Entrance" },
+    { "id": "b1-f0-n2", "floorId": "b1-f0", "name": "Reception Desk", "type": "POI", "x": 220, "y": 350, "isAccessible": true, "category": "Services" },
+    { "id": "b1-f0-n3", "floorId": "b1-f0", "name": "Main Foyer Intersection", "type": "intersection", "x": 340, "y": 350, "isAccessible": true, "category": "Corridor" },
+    { "id": "b1-f0-n4", "floorId": "b1-f0", "name": "CSE Department Office", "type": "office", "x": 340, "y": 200, "isAccessible": true, "category": "Department" },
+    { "id": "b1-f0-n5", "floorId": "b1-f0", "name": "CSE Software Lab 1", "type": "lab", "x": 520, "y": 200, "isAccessible": true, "category": "Lab" },
+    { "id": "b1-f0-n6", "floorId": "b1-f0", "name": "CSE Hardware Lab 2", "type": "lab", "x": 680, "y": 200, "isAccessible": true, "category": "Lab" },
+    { "id": "b1-f0-n7", "floorId": "b1-f0", "name": "Ground Floor Restrooms", "type": "restroom", "x": 520, "y": 500, "isAccessible": true, "category": "Amenities" },
+    { "id": "b1-f0-n8", "floorId": "b1-f0", "name": "Stairs A (Ground)", "type": "stairs", "x": 800, "y": 350, "isAccessible": false, "category": "Vertical" },
+    { "id": "b1-f0-n9", "floorId": "b1-f0", "name": "Elevator A (Ground)", "type": "elevator", "x": 800, "y": 220, "isAccessible": true, "category": "Vertical" },
+    { "id": "b1-f0-n10", "floorId": "b1-f0", "name": "North Exit to Courtyard", "type": "entrance", "x": 920, "y": 350, "isAccessible": true, "category": "Entrance" },
+
+    { "id": "b1-f1-n1", "floorId": "b1-f1", "name": "Stairs A (1st Floor)", "type": "stairs", "x": 800, "y": 350, "isAccessible": false, "category": "Vertical" },
+    { "id": "b1-f1-n2", "floorId": "b1-f1", "name": "Elevator A (1st Floor)", "type": "elevator", "x": 800, "y": 220, "isAccessible": true, "category": "Vertical" },
+    { "id": "b1-f1-n3", "floorId": "b1-f1", "name": "Central Hallway 1F", "type": "intersection", "x": 620, "y": 350, "isAccessible": true, "category": "Corridor" },
+    { "id": "b1-f1-n4", "floorId": "b1-f1", "name": "Faculty Staff Room", "type": "office", "x": 460, "y": 200, "isAccessible": true, "category": "Office" },
+    { "id": "b1-f1-n5", "floorId": "b1-f1", "name": "HOD CSE Chamber", "type": "office", "x": 280, "y": 200, "isAccessible": true, "category": "Office" },
+    { "id": "b1-f1-n6", "floorId": "b1-f1", "name": "Lecture Hall A1", "type": "room", "x": 460, "y": 500, "isAccessible": true, "category": "Classroom" },
+    { "id": "b1-f1-n7", "floorId": "b1-f1", "name": "Lecture Hall A2", "type": "room", "x": 280, "y": 500, "isAccessible": true, "category": "Classroom" },
+
+    { "id": "b1-f2-n1", "floorId": "b1-f2", "name": "Stairs A (2nd Floor)", "type": "stairs", "x": 800, "y": 350, "isAccessible": false, "category": "Vertical" },
+    { "id": "b1-f2-n2", "floorId": "b1-f2", "name": "Elevator A (2nd Floor)", "type": "elevator", "x": 800, "y": 220, "isAccessible": true, "category": "Vertical" },
+    { "id": "b1-f2-n3", "floorId": "b1-f2", "name": "Upper Lobby 2F", "type": "intersection", "x": 620, "y": 350, "isAccessible": true, "category": "Corridor" },
+    { "id": "b1-f2-n4", "floorId": "b1-f2", "name": "Grand Seminar Hall", "type": "room", "x": 360, "y": 200, "isAccessible": true, "category": "Auditorium" },
+    { "id": "b1-f2-n5", "floorId": "b1-f2", "name": "Advanced AI Research Lab", "type": "lab", "x": 360, "y": 500, "isAccessible": true, "category": "Lab" },
+
+    { "id": "b2-f0-n1", "floorId": "b2-f0", "name": "South Entrance B", "type": "entrance", "x": 120, "y": 350, "isAccessible": true, "category": "Entrance" },
+    { "id": "b2-f0-n2", "floorId": "b2-f0", "name": "Reception B", "type": "POI", "x": 260, "y": 350, "isAccessible": true, "category": "Services" },
+    { "id": "b2-f0-n3", "floorId": "b2-f0", "name": "ECE Department Office", "type": "office", "x": 420, "y": 200, "isAccessible": true, "category": "Department" },
+    { "id": "b2-f0-n4", "floorId": "b2-f0", "name": "ECE Microcontroller Lab", "type": "lab", "x": 600, "y": 200, "isAccessible": true, "category": "Lab" },
+    { "id": "b2-f0-n5", "floorId": "b2-f0", "name": "Stairs B (Ground)", "type": "stairs", "x": 750, "y": 350, "isAccessible": false, "category": "Vertical" },
+
+    { "id": "b2-f1-n1", "floorId": "b2-f1", "name": "Stairs B (1st Floor)", "type": "stairs", "x": 750, "y": 350, "isAccessible": false, "category": "Vertical" },
+    { "id": "b2-f1-n2", "floorId": "b2-f1", "name": "Central Campus Library", "type": "room", "x": 480, "y": 200, "isAccessible": true, "category": "Library" },
+    { "id": "b2-f1-n3", "floorId": "b2-f1", "name": "University Auditorium B", "type": "room", "x": 480, "y": 500, "isAccessible": true, "category": "Auditorium" },
+
+    { "id": "out-n1", "floorId": "out-f0", "name": "Main Campus Gate", "type": "entrance", "x": 100, "y": 350, "isAccessible": true, "category": "Entrance" },
+    { "id": "out-n2", "floorId": "out-f0", "name": "Student Canteen", "type": "POI", "x": 380, "y": 350, "isAccessible": true, "category": "Dining" },
+    { "id": "out-n3", "floorId": "out-f0", "name": "Central Plaza Courtyard", "type": "POI", "x": 620, "y": 350, "isAccessible": true, "category": "Plaza" },
+    { "id": "out-n4", "floorId": "out-f0", "name": "Main Parking Lot", "type": "POI", "x": 880, "y": 350, "isAccessible": true, "category": "Parking" }
+  ],
+  "edges": [
+    { "id": "e1", "fromNodeId": "b1-f0-n1", "toNodeId": "b1-f0-n2", "distanceMeters": 15, "walkTimeSeconds": 12, "isAccessible": true, "type": "corridor" },
+    { "id": "e2", "fromNodeId": "b1-f0-n2", "toNodeId": "b1-f0-n3", "distanceMeters": 15, "walkTimeSeconds": 12, "isAccessible": true, "type": "corridor" },
+    { "id": "e3", "fromNodeId": "b1-f0-n3", "toNodeId": "b1-f0-n4", "distanceMeters": 20, "walkTimeSeconds": 16, "isAccessible": true, "type": "corridor" },
+    { "id": "e4", "fromNodeId": "b1-f0-n4", "toNodeId": "b1-f0-n5", "distanceMeters": 25, "walkTimeSeconds": 20, "isAccessible": true, "type": "corridor" },
+    { "id": "e5", "fromNodeId": "b1-f0-n5", "toNodeId": "b1-f0-n6", "distanceMeters": 20, "walkTimeSeconds": 16, "isAccessible": true, "type": "corridor" },
+    { "id": "e6", "fromNodeId": "b1-f0-n3", "toNodeId": "b1-f0-n7", "distanceMeters": 25, "walkTimeSeconds": 20, "isAccessible": true, "type": "corridor" },
+    { "id": "e7", "fromNodeId": "b1-f0-n3", "toNodeId": "b1-f0-n8", "distanceMeters": 50, "walkTimeSeconds": 40, "isAccessible": true, "type": "corridor" },
+    { "id": "e8", "fromNodeId": "b1-f0-n8", "toNodeId": "b1-f0-n9", "distanceMeters": 12, "walkTimeSeconds": 10, "isAccessible": true, "type": "corridor" },
+    { "id": "e9", "fromNodeId": "b1-f0-n8", "toNodeId": "b1-f0-n10", "distanceMeters": 18, "walkTimeSeconds": 15, "isAccessible": true, "type": "corridor" },
+
+    { "id": "e10", "fromNodeId": "b1-f0-n8", "toNodeId": "b1-f1-n1", "distanceMeters": 15, "walkTimeSeconds": 25, "isAccessible": false, "type": "stairs" },
+    { "id": "e11", "fromNodeId": "b1-f0-n9", "toNodeId": "b1-f1-n2", "distanceMeters": 15, "walkTimeSeconds": 15, "isAccessible": true, "type": "elevator" },
+
+    { "id": "e12", "fromNodeId": "b1-f1-n1", "toNodeId": "b1-f1-n2", "distanceMeters": 12, "walkTimeSeconds": 10, "isAccessible": true, "type": "corridor" },
+    { "id": "e13", "fromNodeId": "b1-f1-n1", "toNodeId": "b1-f1-n3", "distanceMeters": 22, "walkTimeSeconds": 18, "isAccessible": true, "type": "corridor" },
+    { "id": "e14", "fromNodeId": "b1-f1-n3", "toNodeId": "b1-f1-n4", "distanceMeters": 20, "walkTimeSeconds": 16, "isAccessible": true, "type": "corridor" },
+    { "id": "e15", "fromNodeId": "b1-f1-n4", "toNodeId": "b1-f1-n5", "distanceMeters": 22, "walkTimeSeconds": 18, "isAccessible": true, "type": "corridor" },
+    { "id": "e16", "fromNodeId": "b1-f1-n3", "toNodeId": "b1-f1-n6", "distanceMeters": 20, "walkTimeSeconds": 16, "isAccessible": true, "type": "corridor" },
+    { "id": "e17", "fromNodeId": "b1-f1-n6", "toNodeId": "b1-f1-n7", "distanceMeters": 22, "walkTimeSeconds": 18, "isAccessible": true, "type": "corridor" },
+
+    { "id": "e18", "fromNodeId": "b1-f1-n1", "toNodeId": "b1-f2-n1", "distanceMeters": 15, "walkTimeSeconds": 25, "isAccessible": false, "type": "stairs" },
+    { "id": "e19", "fromNodeId": "b1-f1-n2", "toNodeId": "b1-f2-n2", "distanceMeters": 15, "walkTimeSeconds": 15, "isAccessible": true, "type": "elevator" },
+
+    { "id": "e20", "fromNodeId": "b1-f2-n1", "toNodeId": "b1-f2-n2", "distanceMeters": 12, "walkTimeSeconds": 10, "isAccessible": true, "type": "corridor" },
+    { "id": "e21", "fromNodeId": "b1-f2-n1", "toNodeId": "b1-f2-n3", "distanceMeters": 22, "walkTimeSeconds": 18, "isAccessible": true, "type": "corridor" },
+    { "id": "e22", "fromNodeId": "b1-f2-n3", "toNodeId": "b1-f2-n4", "distanceMeters": 30, "walkTimeSeconds": 24, "isAccessible": true, "type": "corridor" },
+    { "id": "e23", "fromNodeId": "b1-f2-n3", "toNodeId": "b1-f2-n5", "distanceMeters": 30, "walkTimeSeconds": 24, "isAccessible": true, "type": "corridor" },
+
+    { "id": "e24", "fromNodeId": "b2-f0-n1", "toNodeId": "b2-f0-n2", "distanceMeters": 18, "walkTimeSeconds": 14, "isAccessible": true, "type": "corridor" },
+    { "id": "e25", "fromNodeId": "b2-f0-n2", "toNodeId": "b2-f0-n3", "distanceMeters": 20, "walkTimeSeconds": 16, "isAccessible": true, "type": "corridor" },
+    { "id": "e26", "fromNodeId": "b2-f0-n3", "toNodeId": "b2-f0-n4", "distanceMeters": 22, "walkTimeSeconds": 18, "isAccessible": true, "type": "corridor" },
+    { "id": "e27", "fromNodeId": "b2-f0-n2", "toNodeId": "b2-f0-n5", "distanceMeters": 55, "walkTimeSeconds": 44, "isAccessible": true, "type": "corridor" },
+
+    { "id": "e28", "fromNodeId": "b2-f0-n5", "toNodeId": "b2-f1-n1", "distanceMeters": 15, "walkTimeSeconds": 25, "isAccessible": false, "type": "stairs" },
+    { "id": "e29", "fromNodeId": "b2-f1-n1", "toNodeId": "b2-f1-n2", "distanceMeters": 30, "walkTimeSeconds": 24, "isAccessible": true, "type": "corridor" },
+    { "id": "e30", "fromNodeId": "b2-f1-n1", "toNodeId": "b2-f1-n3", "distanceMeters": 30, "walkTimeSeconds": 24, "isAccessible": true, "type": "corridor" },
+
+    { "id": "e31", "fromNodeId": "out-n1", "toNodeId": "out-n2", "distanceMeters": 40, "walkTimeSeconds": 32, "isAccessible": true, "type": "walkway" },
+    { "id": "e32", "fromNodeId": "out-n2", "toNodeId": "out-n3", "distanceMeters": 35, "walkTimeSeconds": 28, "isAccessible": true, "type": "walkway" },
+    { "id": "e33", "fromNodeId": "out-n3", "toNodeId": "out-n4", "distanceMeters": 45, "walkTimeSeconds": 36, "isAccessible": true, "type": "walkway" },
+
+    { "id": "e34", "fromNodeId": "out-n1", "toNodeId": "b1-f0-n1", "distanceMeters": 25, "walkTimeSeconds": 20, "isAccessible": true, "type": "walkway" },
+    { "id": "e35", "fromNodeId": "out-n3", "toNodeId": "b1-f0-n10", "distanceMeters": 30, "walkTimeSeconds": 24, "isAccessible": true, "type": "walkway" },
+    { "id": "e36", "fromNodeId": "out-n3", "toNodeId": "b2-f0-n1", "distanceMeters": 35, "walkTimeSeconds": 28, "isAccessible": true, "type": "walkway" }
+  ],
+  "accessPoints": [
+    { "id": "ap-b1-1", "mac": "AP:B1:01", "name": "CSE Main Foyer AP", "floorId": "b1-f0", "x": 340, "y": 350 },
+    { "id": "ap-b1-2", "mac": "AP:B1:02", "name": "CSE Labs AP", "floorId": "b1-f0", "x": 600, "y": 200 },
+    { "id": "ap-b1-3", "mac": "AP:B1:03", "name": "Elevator A AP", "floorId": "b1-f0", "x": 800, "y": 280 },
+    { "id": "ap-b1-4", "mac": "AP:B1:04", "name": "1F Faculty AP", "floorId": "b1-f1", "x": 370, "y": 200 },
+    { "id": "ap-b1-5", "mac": "AP:B1:05", "name": "1F Classrooms AP", "floorId": "b1-f1", "x": 370, "y": 500 },
+    { "id": "ap-b1-6", "mac": "AP:B1:06", "name": "2F Seminar AP", "floorId": "b1-f2", "x": 360, "y": 200 },
+    { "id": "ap-b2-1", "mac": "AP:B2:01", "name": "ECE Foyer AP", "floorId": "b2-f0", "x": 260, "y": 350 },
+    { "id": "ap-b2-2", "mac": "AP:B2:02", "name": "Library AP", "floorId": "b2-f1", "x": 480, "y": 200 }
+  ]
+}
